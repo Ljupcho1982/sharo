@@ -6,6 +6,13 @@
 Android апликација (PWA + Capacitor) за прошетка и друштво за кучиња. Бесплатно —
 меѓу корисниците не се разменуваат пари.
 
+[**Преземи APK**](https://github.com/Ljupcho1982/sharo/releases/latest/download/sharo.apk) ·
+[**Страница за преземање**](https://ljupcho1982.github.io/sharo/)
+
+<img src="docs/demo.gif" alt="Демо на Шаро" width="330">
+
+_Заклучен оглас → групна прошетка → ново ниво → чеклиста пред самостојна прошетка._
+
 ---
 
 ## Идејата зад дизајнот
@@ -99,6 +106,8 @@ npm run www      # копира во www/ (webDir за Capacitor)
 npm run sync     # www + cap sync android
 npm run apk      # гради debug APK
 npm run shots    # скринови со headless Chrome → docs/shots/
+npm run gif      # demo GIF → docs/demo.gif
+npm run qr       # QR за Pages страницата + проверка дека се декодира назад
 ```
 
 Dev server: запис `sharo` во `.claude/launch.json`, порта 4380.

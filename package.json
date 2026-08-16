@@ -8,6 +8,7 @@
     "sync": "npm run www && npx cap sync android",
     "apk": "npm run sync && cd android && gradlew.bat assembleDebug",
     "shots": "node tools/make-shots.js",
+    "gif": "node tools/make-gif.js",
     "qr": "node tools/make-qr.js && node tools/verify-qr.js"
   },
   "license": "MIT",
@@ -18,6 +19,7 @@
     "@capacitor/core": "^8.5.0"
   },
   "devDependencies": {
+    "gifenc": "^1.0.3",
     "jsqr": "^1.4.0",
     "pngjs": "^7.0.0",
     "puppeteer-core": "^25.7.0",
