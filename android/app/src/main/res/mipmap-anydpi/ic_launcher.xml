@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Legacy икона за API 24–25 (од API 26 се користи adaptive-icon). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path android:pathData="M24,2h60a22,22 0 0,1 22,22v60a22,22 0 0,1 -22,22h-60a22,22 0 0,1 -22,-22v-60a22,22 0 0,1 22,-22z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="2" android:startY="2" android:endX="106" android:endY="106">
+                <item android:offset="0" android:color="#FFC9772F" />
+                <item android:offset="1" android:color="#FF8D4F1C" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <group android:scaleX="0.258" android:scaleY="0.258"
+           android:translateX="-12" android:translateY="-18">
+
+        <path android:fillColor="#FFA8642A" android:strokeColor="#FF2E2318" android:strokeWidth="13"
+              android:pathData="M105,268 a47,88 0 1,0 94,0 a47,88 0 1,0 -94,0z" />
+        <path android:fillColor="#FFA8642A" android:strokeColor="#FF2E2318" android:strokeWidth="13"
+              android:pathData="M313,268 a47,88 0 1,0 94,0 a47,88 0 1,0 -94,0z" />
+        <path android:fillColor="#FFE8B978" android:strokeColor="#FF2E2318" android:strokeWidth="14"
+              android:pathData="M144,262 a112,106 0 1,0 224,0 a112,106 0 1,0 -224,0z" />
+        <path android:fillColor="#FFFDF3E0" android:strokeColor="#FF2E2318" android:strokeWidth="12"
+              android:pathData="M188,326 a68,52 0 1,0 136,0 a68,52 0 1,0 -136,0z" />
+        <path android:fillColor="#FF2E2318"
+              android:pathData="M227,300 h58 a29,29 0 0,1 -29,30 a29,29 0 0,1 -29,-30 z" />
+        <path android:strokeColor="#FF2E2318" android:strokeWidth="12" android:strokeLineCap="round"
+              android:pathData="M256,331 v22" />
+        <path android:strokeColor="#FF2E2318" android:strokeWidth="12" android:strokeLineCap="round"
+              android:pathData="M256,353 q-22,17 -36,1" />
+        <path android:strokeColor="#FF2E2318" android:strokeWidth="12" android:strokeLineCap="round"
+              android:pathData="M256,353 q22,17 36,1" />
+        <path android:fillColor="#FF2E2318" android:pathData="M189,242 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0z" />
+        <path android:fillColor="#FF2E2318" android:pathData="M287,242 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M207,235 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M305,235 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0z" />
+    </group>
+</vector>

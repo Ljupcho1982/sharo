@@ -1,0 +1,26 @@
+{
+  "name": "sharo",
+  "version": "1.0.0",
+  "description": "Шаро — прошетка и друштво за кучиња",
+  "main": "app.js",
+  "scripts": {
+    "www": "powershell -ExecutionPolicy Bypass -File ./copy-www.ps1",
+    "sync": "npm run www && npx cap sync android",
+    "apk": "npm run sync && cd android && gradlew.bat assembleDebug",
+    "shots": "node tools/make-shots.js",
+    "qr": "node tools/make-qr.js && node tools/verify-qr.js"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "^8.5.0",
+    "@capacitor/cli": "^8.5.0",
+    "@capacitor/core": "^8.5.0"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0",
+    "puppeteer-core": "^25.7.0",
+    "qrcode": "^1.5.4"
+  }
+}

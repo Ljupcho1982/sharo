@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Шаро — преземи за Android</title>
+<meta name="description" content="Некои имаат куче, но немаат време. Други имаат време и љубов кон кучињата, но немаат куче. Шаро ги поврзува — прошетка, друштво и групни прошетки, бесплатно." />
+<meta property="og:title" content="Шаро" />
+<meta property="og:description" content="Кучето е мостот меѓу луѓето. Апликација што спојува сопственици без време со луѓе што сакаат куче." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<style>
+  :root{
+    --bg:#1a120a; --card:#251a10; --line:#3b2b1b;
+    --fg:#f7efe4; --muted:#b7a48d; --accent:#e29a52; --accent2:#a05f24; --green:#5da882;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
+    background-image:
+      radial-gradient(70vw 55vh at 10% -8%, #c9772f38, transparent 70%),
+      radial-gradient(60vw 45vh at 95% 4%, #3f7d5c26, transparent 70%);
+    background-attachment:fixed;
+    line-height:1.6;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:44px 20px 80px}
+  header{text-align:center;margin-bottom:34px}
+  .logo{width:96px;height:96px;margin-bottom:14px;border-radius:24px}
+  h1{font-size:clamp(30px,6vw,46px);margin:0 0 6px;letter-spacing:-.5px}
+  .tag{color:var(--muted);font-size:clamp(15px,2.6vw,19px);margin:0 auto;max-width:620px}
+  .kinds{margin:18px 0 0;color:var(--muted);font-size:15px}
+  .kinds b{color:var(--fg);font-weight:600}
+
+  .get{
+    display:grid;grid-template-columns:220px 1fr;gap:26px;align-items:center;
+    background:var(--card);border:1px solid var(--line);border-radius:22px;
+    padding:26px;margin:34px 0;
+  }
+  .qr{background:#fff;border-radius:16px;padding:12px;line-height:0}
+  .qr img{width:100%;height:auto;display:block}
+  .btn{
+    display:inline-block;background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#1a0f04;text-decoration:none;font-size:17px;font-weight:700;
+    padding:15px 26px;border-radius:14px;margin:2px 0 12px;
+  }
+  .btn.ghost{background:#ffffff10;border:1px solid var(--line);color:var(--fg);font-weight:600}
+  .small{color:var(--muted);font-size:13.5px;margin:0}
+
+  .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin:36px 0}
+  .shots figure{margin:0}
+  .shots img{width:100%;border-radius:16px;border:1px solid var(--line);display:block}
+  .shots figcaption{color:var(--muted);font-size:13px;text-align:center;margin-top:8px}
+
+  section{margin:34px 0}
+  h2{font-size:21px;margin:0 0 10px}
+  p{margin:0 0 12px}
+  ul{margin:0 0 12px;padding-left:20px}
+  li{margin-bottom:7px}
+
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--accent);font-size:12.5px;text-transform:uppercase;letter-spacing:.6px}
+  td:first-child{white-space:nowrap;font-weight:600}
+
+  .rule{
+    background:#ffffff08;border:1px solid var(--line);border-left:3px solid var(--green);
+    border-radius:12px;padding:14px 16px;font-size:15px;margin:16px 0
+  }
+  .note{
+    background:#ffffff08;border:1px solid var(--line);border-left:3px solid var(--accent);
+    border-radius:12px;padding:14px 16px;color:var(--muted);font-size:14.5px;margin:16px 0
+  }
+  footer{text-align:center;color:var(--muted);font-size:13.5px;margin-top:50px}
+  a{color:var(--accent)}
+  @media(max-width:640px){ .get{grid-template-columns:1fr;text-align:center} .qr{max-width:230px;margin:0 auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img class="logo" src="icon.svg" alt="" />
+    <h1>Шаро</h1>
+    <p class="tag">
+      Некои имаат куче, но немаат време. Други имаат време и љубов кон кучињата,
+      но немаат куче. Шаро ги поврзува.
+    </p>
+    <p class="kinds">
+      <b>👥 групна прошетка</b> · <b>🐕 дружење куче-куче</b> · <b>🤝 запознавање</b> ·
+      <b>🦮 прошетка</b> · <b>🏃 трчање</b> · <b>🏠 чување</b>
+    </p>
+  </header>
+
+  <div class="get">
+    <div class="qr"><img src="qr.png" alt="QR код за оваа страница" /></div>
+    <div>
+      <a class="btn" href="https://github.com/Ljupcho1982/sharo/releases/latest/download/sharo.apk">
+        ⬇ Преземи за Android (APK)
+      </a><br />
+      <a class="btn ghost" href="https://github.com/Ljupcho1982/sharo">Изворен код на GitHub</a>
+      <p class="small">
+        Скенирај го QR-от со телефон за да дојдеш на оваа страница, па допри „Преземи“.
+        Бесплатно, без реклами, без сметка, без интернет — сè останува на телефонот.
+      </p>
+    </div>
+  </div>
+
+  <div class="shots">
+    <figure><img src="shots/04-oglasi.png" alt="Листа на огласи" /><figcaption>Огласи во твојот кварт</figcaption></figure>
+    <figure><img src="shots/05-zaklucheno.png" alt="Заклучен оглас" /><figcaption>Заклучено — и точно зошто</figcaption></figure>
+    <figure><img src="shots/06-pasos.png" alt="Пасош на куче" /><figcaption>Пасош: здравје и однесување</figcaption></figure>
+    <figure><img src="shots/09-proshetka.png" alt="Чеклиста пред прошетка" /><figcaption>Чеклиста пред тргнување</figcaption></figure>
+    <figure><img src="shots/07-nivoa.png" alt="Скала на доверба" /><figcaption>Скалата на доверба</figcaption></figure>
+    <figure><img src="shots/08-dela.png" alt="Добри дела" /><figcaption>Добри дела, без поени</figcaption></figure>
+  </div>
+
+  <section>
+    <h2>Идејата</h2>
+    <p>
+      Шест работи што луѓето можат да прават заедно со куче личат на шест различни
+      апликации. Не се. <b>Тие се нивоа на доверба.</b>
+    </p>
+    <p>
+      Сè во Шаро е еден објект — <b>средба</b>. Разликата меѓу „групна прошетка во паркот“
+      и „чување три дена“ не е различен екран, туку различен ризик. И тука е целата поента:
+      она што можеш да го направиш зависи од тоа што веќе си направил.
+    </p>
+
+    <table>
+      <tr><th>Ниво</th><th>Како се стигнува</th><th>Што отклучува</th></tr>
+      <tr><td>🌱 0 · Нов</td><td>регистрација</td><td>групна прошетка, дружење куче-куче</td></tr>
+      <tr><td>🤝 1 · Запознаен</td><td>потврден телефон + фото + 1 групна прошетка</td><td>запознавање 1:1, сопственикот присутен</td></tr>
+      <tr><td>🛡️ 2 · Проверен</td><td>документ + 3 средби + оцена 4.0+</td><td>самостојна прошетка, трчање</td></tr>
+      <tr><td>⭐ 3 · Доверлив</td><td>10 средби + оцена 4.5+</td><td>чување дома</td></tr>
+    </table>
+
+    <div class="rule">
+      И едно правило што важи <b>засекогаш</b>, на секое ниво: за да земеш куче сам,
+      мора претходно да имаш завршено <b>запознавање со тој ист сопственик</b>.
+      Тоа не е препорака во ситниот текст — апликацијата не ти дава копче.
+    </div>
+  </section>
+
+  <section>
+    <h2>Што има внатре</h2>
+    <ul>
+      <li><b>Пасош на куче</b> — чип, вакцини, алергии, лекови, храна, ветеринар, и најважното:
+          како е кон деца и кон други кучиња, дали влече на кајш, и „што мора да знаеш“.</li>
+      <li><b>Прошетка во тек</b> — чеклиста пред тргнување, фотографија на кучето пред и по,
+          тајмер, чеклиста при враќање.</li>
+      <li><b>SOS копче</b> — сопственик, ветеринар, број на чип, алергии и лекови на еден екран.</li>
+      <li><b>Добри дела наместо поени</b> — средби, кучиња, луѓе, часови надвор, километри.
+          Без продавница за беџови.</li>
+      <li><b>Осум правила</b> што ги гледаш пред да влезеш, не откако ќе згрешиш.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Чесно: што е вистинско, а што демо</h2>
+    <p>
+      Ова е <b>прототип</b>. Вистинската Шаро е двострана мрежа и бара сервер —
+      затоа заедницата во оваа верзија (12 луѓе, 9 кучиња, 12 огласи) е
+      <b>вградена демонстрација</b>. Нема сервер и ништо не излегува од телефонот.
+    </p>
+    <p>
+      Сè друго работи навистина: нивоата и целиот гејтинг, правилото за претходно
+      запознавање, животниот циклус на средбата, фотографиите при предавање, оцените,
+      бројачите, твоите кучиња и твоите огласи.
+    </p>
+  </section>
+
+  <section>
+    <h2>Инсталација</h2>
+    <p>
+      Ова е <b>debug APK</b>, не е од Google Play. Кога ќе го отвориш, Android ќе побара
+      да дозволиш инсталација од непознати извори за прелистувачот — тоа е нормално за
+      апликации што не се објавени на Play. Апликацијата нема ниту една дозвола.
+    </p>
+    <div class="note">
+      <b>Правна забелешка.</b> Шаро ги поврзува луѓето, но не е страна во договорот меѓу нив.
+      Одговорноста за кучето и за евентуална штета останува кај сопственикот и кај лицето што
+      го држи кучето во тој момент. Апликацијата не обезбедува осигурување и не гарантира за
+      корисниците. Верификацијата ја намалува, но не ја отстранува ризиката.
+    </div>
+  </section>
+
+  <footer>
+    Отворен код · MIT · <a href="https://github.com/Ljupcho1982/sharo">github.com/Ljupcho1982/sharo</a>
+  </footer>
+
+</div>
+</body>
+</html>

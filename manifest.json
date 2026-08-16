@@ -1,0 +1,14 @@
+{
+  "name": "Шаро — прошетка и друштво за кучиња",
+  "short_name": "Шаро",
+  "description": "Некои имаат куче, но немаат време. Други имаат време и љубов кон кучињата, но немаат куче. Шаро ги поврзува.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf6f0",
+  "theme_color": "#8d4f1c",
+  "lang": "mk",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#8d4f1c">
+  <title>Шаро</title>
+  <meta name="description" content="Некои имаат куче, но немаат време. Други имаат време и љубов кон кучињата, но немаат куче. Шаро ги поврзува.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ================= ОНБОРДИНГ ================= -->
+<div id="onboard" class="fullscreen hidden"></div>
+
+<!-- ================= АКТИВНА СРЕДБА ================= -->
+<div id="walk" class="fullscreen hidden"></div>
+
+<!-- ================= ГЛАВНА ================= -->
+<div id="app" class="hidden">
+
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-mark" id="brand-mark"></span>
+      <div>
+        <h1>Шаро</h1>
+        <p class="tagline">Кучето е мостот меѓу луѓето</p>
+      </div>
+    </div>
+    <button id="level-chip" class="level-chip" title="Твоето ниво на доверба"></button>
+  </header>
+
+  <main id="main">
+
+    <!-- ---------------- ДОМА ---------------- -->
+    <section id="tab-doma" class="panel active">
+      <div id="doma-hi"></div>
+      <div id="doma-next"></div>
+      <div id="doma-level"></div>
+      <div id="doma-quick"></div>
+      <div id="doma-near"></div>
+    </section>
+
+    <!-- ---------------- ОГЛАСИ ---------------- -->
+    <section id="tab-oglasi" class="panel">
+      <div class="filters">
+        <div class="chips" id="f-tip"></div>
+        <div class="filter-row">
+          <select id="f-kvart" class="sel"></select>
+          <label class="switch">
+            <input type="checkbox" id="f-mozam">
+            <span>Само што можам</span>
+          </label>
+        </div>
+      </div>
+      <p class="hint" id="oglasi-count"></p>
+      <div id="oglasi-list"></div>
+      <button id="new-oglas" class="fab" title="Нов оглас">+</button>
+    </section>
+
+    <!-- ---------------- СРЕДБИ ---------------- -->
+    <section id="tab-sredbi" class="panel">
+      <div class="segmented" id="sredbi-seg">
+        <button class="seg active" data-seg="idni">Претстојни</button>
+        <button class="seg" data-seg="minati">Поминати</button>
+      </div>
+      <div id="sredbi-list"></div>
+    </section>
+
+    <!-- ---------------- КУЧИЊА ---------------- -->
+    <section id="tab-kuchinja" class="panel">
+      <h2 class="sect-title">Моите кучиња</h2>
+      <div id="moi-kuchinja"></div>
+      <button id="add-dog" class="btn btn-primary btn-block">+ Додади куче</button>
+      <h2 class="sect-title">Кучиња во заедницата</h2>
+      <p class="hint">Кучињата што ги запозна и оние што бараат друштво во твојот крај.</p>
+      <div id="site-kuchinja"></div>
+    </section>
+
+    <!-- ---------------- ЈАС ---------------- -->
+    <section id="tab-jas" class="panel">
+      <div id="jas-card"></div>
+      <div id="jas-dela"></div>
+      <div id="jas-verif"></div>
+      <div id="jas-nivoa"></div>
+      <div class="list-links">
+        <button class="link-row" data-open="pravila"><span>🛡️</span> Правила и безбедност <i>›</i></button>
+        <button class="link-row" data-open="tipovi"><span>🐾</span> Типови средби <i>›</i></button>
+        <button class="link-row" data-open="pravno"><span>⚖️</span> Правна забелешка <i>›</i></button>
+        <button class="link-row" data-open="postavki"><span>⚙️</span> Поставки <i>›</i></button>
+      </div>
+      <p class="demo-note" id="demo-note"></p>
+    </section>
+
+  </main>
+
+  <nav class="tabbar" id="tabbar">
+    <button class="tab active" data-tab="doma"><span>🏠</span>Дома</button>
+    <button class="tab" data-tab="oglasi"><span>🐾</span>Огласи</button>
+    <button class="tab" data-tab="sredbi"><span>📅</span>Средби<i class="badge hidden" id="tab-badge"></i></button>
+    <button class="tab" data-tab="kuchinja"><span>🦴</span>Кучиња</button>
+    <button class="tab" data-tab="jas"><span>👤</span>Јас</button>
+  </nav>
+</div>
+
+<!-- ================= ЛИСТ (bottom sheet) ================= -->
+<div id="sheet-wrap" class="sheet-wrap hidden">
+  <div class="sheet-bg" id="sheet-bg"></div>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true">
+    <div class="sheet-head">
+      <h2 id="sheet-title"></h2>
+      <button class="icon-btn ghost" id="sheet-close" aria-label="Затвори">✕</button>
+    </div>
+    <div class="sheet-body" id="sheet-body"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="data.js"></script>
+<script src="illus.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

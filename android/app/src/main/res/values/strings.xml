@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Шаро</string>
+    <string name="title_activity_main">Шаро</string>
+    <string name="package_name">mk.sharo.app</string>
+    <string name="custom_url_scheme">mk.sharo.app</string>
+</resources>
